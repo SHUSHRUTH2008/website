@@ -182,8 +182,8 @@ Publish the website in the given URL.
 
 ```
 # OUTPUT:
-![alt text](<../Screenshot 2026-12-04 201506.png>)
-![alt text](<../Screenshot 2026-12-04 200742.png>)
+![alt text](<Screenshot 2026-12-04 201506.png>)
+![alt text](<Screenshot 2026-12-04 200742.png>)
 
 # RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
